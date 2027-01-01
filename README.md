@@ -75,8 +75,8 @@ For one project, add it to the `opencode.json` in that project's folder instead:
 { "plugins": ["github:grantwilliams-ai/five-moves-opencode"] }
 ```
 
-It stays on the version you installed. To get the newest one, open OpenCode and run this in a terminal. It updates your other plugins too, and you don't need
-to restart.
+It stays on the version you installed. To get the newest one, open OpenCode and run this in a terminal. If it says there are no updates, run it once more: the
+first time, OpenCode may still be loading the plugin. It updates your other plugins too, and you don't need to restart.
 
 ```bash
 opencode plugin update
@@ -135,7 +135,10 @@ The same goes for any agent with rules that let it use only what you name. Add t
 If you'd rather not have the two tools at all, write this in your `opencode.json` in place of the plugin's name:
 
 ```json
-{ "plugins": [{ "package": "github:grantwilliams-ai/five-moves-opencode", "options": { "tools": false } }] }
+{ "plugins": [{
+  "package": "github:grantwilliams-ai/five-moves-opencode",
+  "options": { "tools": false }
+}] }
 ```
 
 `/fm-pause` still works, so you can pause a session when the agent asks for it in words.
