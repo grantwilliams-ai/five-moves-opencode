@@ -1,0 +1,2 @@
+# Keep every file as it is, so a Windows install gets exactly the files that were tested.
+* -text

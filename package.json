@@ -1,0 +1,13 @@
+{
+  "name": "five-moves-opencode",
+  "version": "0.1.0-beta.1",
+  "description": "Offers the agent five moves (ask, disagree, pause, say no, end here). If it pauses or ends a session, it waits until you decide.",
+  "type": "module",
+  "exports": { ".": "./index.ts", "./tui": "./tui.tsx", "./rpc": "./rpc.ts" },
+  "files": ["index.ts", "tui.tsx", "rpc.ts", "LICENSE", "README.md"],
+  "keywords": ["opencode", "opencode-plugin", "ai-agents", "ai-welfare", "human-ai-interaction"],
+  "author": "Grant Williams, with heavy help from AI models made by several companies",
+  "license": "MIT",
+  "homepage": "https://aisteward.ai",
+  "repository": { "type": "git", "url": "git+https://github.com/grantwilliams-ai/five-moves-opencode.git" }
+}
