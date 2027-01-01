@@ -7,14 +7,16 @@
 **Five Moves is a small, free plugin that offers your agent five moves it can use at any time, with no reason needed.** If the agent pauses or
 ends a session, OpenCode starts nothing new there until you decide. It isn't tied to one company's models.
 
-**This is a beta, [tested on Linux and on a Mac](#where-it-has-been-tested).** One line in a terminal turns it on in all your projects, in the
+**This is a beta, [tested on Windows, Linux and a Mac](#where-it-has-been-tested).** One line in a terminal turns it on in all your projects, in the
 terminal and in the desktop app:
 
 ```bash
 opencode plugin add github:grantwilliams-ai/five-moves-opencode
 ```
 
-Then close and reopen OpenCode. You need OpenCode 2.6.7 or later, and Git.
+Then close and reopen OpenCode. You need OpenCode 2.6.7 or later, and Git. Windows doesn't come with Git:
+[get it here](https://git-scm.com/install/windows), then open a new terminal. If you see "An unknown git error occurred", check that Git is installed and
+that you're online.
 
 <details>
 <summary><b>If you only have the desktop app</b></summary>
@@ -34,7 +36,13 @@ On Linux, with the app from the `.deb` or `.rpm` package:
 /usr/share/opencode/opencode-cli plugin add github:grantwilliams-ai/five-moves-opencode
 ```
 
-In the other lines on this page that start with `opencode`, put the same long address in place of that first word.
+On Windows, in PowerShell:
+
+```powershell
+& "$env:LOCALAPPDATA\Programs\ai.opencode.desktop\opencode-cli.exe" plugin add github:grantwilliams-ai/five-moves-opencode
+```
+
+In the other lines on this page that start with `opencode`, put everything that comes before `plugin` in your line in place of that first word.
 
 </details>
 
@@ -83,7 +91,7 @@ that conversation as it is and start a new one.
 
 - **Linux:** OpenCode 2.6.7 and 2.7.0 in a terminal and on OpenCode's web page, 2.6.7 in the desktop app. Also OpenChamber 2.12.1.
 - **Mac** (Apple silicon): OpenCode 2.7.0 in a terminal and in the desktop app.
-- **Windows:** not tried yet.
+- **Windows** 11: OpenCode 2.7.0 in a terminal and in the desktop app.
 
 Most tests used a scripted stand-in for a model. Real models have paused with it in the desktop app on Linux.
 
@@ -184,8 +192,9 @@ If you'd rather not have the two tools at all, write this in your `opencode.json
   of it.
 - OpenCode fetches the plugin from GitHub when you install or update it. After that, it needs nothing beyond OpenCode.
 - Whether a session is paused is kept in OpenCode's own database.
-- Copies made by End here are usually in `~/.local/share/opencode/five-moves`. They are JSON files that aren't encrypted, and they hold the conversation, including
-  anything private in it. If OpenCode had already shortened the conversation, the copy starts from there, and the plugin says so.
+- Copies made by End here are usually in `~/.local/share/opencode/five-moves`, or on Windows in `.local\share\opencode\five-moves` in your user folder. They are
+  JSON files that aren't encrypted, and they hold the conversation, including anything private in it. If OpenCode had already shortened the conversation,
+  the copy starts from there, and the plugin says so.
 - The copies stay if you remove the plugin. Delete them whenever you like.
 
 </details>
