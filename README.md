@@ -7,14 +7,36 @@
 **Five Moves is a small, free plugin that offers your agent five moves it can use at any time, with no reason needed.** If the agent pauses or
 ends a session, OpenCode starts nothing new there until you decide. It isn't tied to one company's models.
 
-**This is a beta, [tested on Linux](#where-it-has-been-tested).** One line in a terminal turns it on in all your projects, in the terminal and in
-the desktop app:
+**This is a beta, [tested on Linux and on a Mac](#where-it-has-been-tested).** One line in a terminal turns it on in all your projects, in the
+terminal and in the desktop app:
 
 ```bash
 opencode plugin add github:grantwilliams-ai/five-moves-opencode
 ```
 
 Then close and reopen OpenCode. You need OpenCode 2.6.7 or later, and Git.
+
+<details>
+<summary><b>If you only have the desktop app</b></summary>
+
+The app carries its own copy of OpenCode's terminal program, so there's nothing else to install. Use the line for your computer instead of the one
+above.
+
+On a Mac, with OpenCode in your Applications folder:
+
+```bash
+/Applications/OpenCode.app/Contents/Resources/opencode-cli plugin add github:grantwilliams-ai/five-moves-opencode
+```
+
+On Linux, with the app from the `.deb` or `.rpm` package:
+
+```bash
+/usr/share/opencode/opencode-cli plugin add github:grantwilliams-ai/five-moves-opencode
+```
+
+In the other lines on this page that start with `opencode`, put the same long address in place of that first word.
+
+</details>
 
 If an agent ends a session, the plugin tries to save a copy of the conversation on your computer. The copy isn't encrypted. The plugin itself sends
 nothing over the network.
@@ -59,10 +81,11 @@ that conversation as it is and start a new one.
 
 ## Where it has been tested
 
-On Linux, with OpenCode 2.6.7 and 2.7.0: in a terminal, on OpenCode's web page and in its desktop app. Also in OpenChamber 2.12.1. Most tests used a
-scripted stand-in for a model. Real models have paused with it in the desktop app.
+- **Linux:** OpenCode 2.6.7 and 2.7.0 in a terminal and on OpenCode's web page, 2.6.7 in the desktop app. Also OpenChamber 2.12.1.
+- **Mac** (Apple silicon): OpenCode 2.7.0 in a terminal and in the desktop app.
+- **Windows:** not tried yet.
 
-It hasn't been tried on a Mac or on Windows yet.
+Most tests used a scripted stand-in for a model. Real models have paused with it in the desktop app on Linux.
 
 ## More details
 
